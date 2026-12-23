@@ -44,9 +44,9 @@ gem "thruster", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 2.3"
 
-gem "neighbor", "~> 1.0"
+gem "neighbor", "~> 1.2"
 gem "ruby-openai", "~> 8.3"
-gem "omniauth", "~> 2.1"
+gem "omniauth", "~> 2.4"
 gem "omniauth-github", "~> 2.0"
 gem "omniauth-rails_csrf_protection", "~> 2.0"
 gem "strong_migrations", "~> 2.7"
